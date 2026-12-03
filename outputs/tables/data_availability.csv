@@ -1,0 +1,7 @@
+﻿metric,available,evidence
+heldout_top1_top5_seed,True,45 complete recorded runs
+aggregate_f1_gap_ece,True,15 final displayed tables; rounded aggregates
+epoch_probe_acc_dev_ce,True,1791/1800 stdout epoch records
+last_train_ce_90000_images,False,Requires result.json from each run
+per_image_bootstrap,False,Requires heldout_predictions.npz and matching manifests
+raw_split_hash_independent_check,False,Requires protocol.json and split_manifest.json

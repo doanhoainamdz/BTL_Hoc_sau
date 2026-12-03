@@ -1,0 +1,10 @@
+depth,seed,plain_ce,residual_ce,plain_minus_residual_ce,pair_available
+10,17,,,,False
+10,29,,,,False
+10,43,,,,False
+18,17,,,,False
+18,29,,,,False
+18,43,,,,False
+34,17,,,,False
+34,29,,,,False
+34,43,,,,False

@@ -1,0 +1,16 @@
+﻿true_label,plunger,syringe,wooden spoon,pop bottle,pole,swimming trunks,standard poodle,bow tie,reel,umbrella,oboe,bucket,bannister,hog,dumbbell
+plunger,9,0,5,0,0,0,0,1,0,0,0,0,0,0,4
+syringe,0,11,0,0,1,0,0,1,0,0,1,0,0,0,0
+wooden spoon,1,0,11,0,1,0,0,1,1,0,0,0,0,0,0
+pop bottle,0,0,0,12,0,0,1,1,0,0,0,1,0,0,0
+pole,0,1,1,0,13,0,0,0,0,0,0,0,0,0,1
+swimming trunks,0,0,0,0,0,14,0,0,2,2,0,0,0,0,0
+standard poodle,0,0,0,0,0,2,15,0,0,0,0,0,0,0,0
+bow tie,0,0,0,0,0,1,0,15,0,1,2,0,0,1,0
+reel,0,1,1,0,2,1,0,0,15,0,0,0,0,0,2
+umbrella,1,0,0,0,0,0,0,0,0,16,0,0,0,0,0
+oboe,0,0,0,0,0,0,0,3,1,0,16,0,0,0,1
+bucket,0,0,0,0,0,0,0,0,0,0,0,17,0,0,0
+bannister,0,1,0,0,1,0,0,0,1,0,0,0,17,0,0
+hog,0,0,1,0,0,0,1,0,0,0,0,0,0,18,0
+dumbbell,4,1,0,0,0,0,0,1,0,0,0,0,0,0,18

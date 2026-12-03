@@ -1,0 +1,6 @@
+﻿true_label,predicted_label,count,pct_of_true_class
+plunger,wooden spoon,5,10.0
+dumbbell,plunger,4,8.0
+plunger,dumbbell,4,8.0
+oboe,bow tie,3,6.0
+bow tie,oboe,2,4.0

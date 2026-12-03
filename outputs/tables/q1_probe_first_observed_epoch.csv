@@ -1,0 +1,4 @@
+depth,threshold_pct,paired_seeds,plain_mean_epoch,residual_mean_epoch,residual_earlier_epochs
+10,80,3,21.000000,20.000000,1.000000
+18,80,3,18.666667,16.333333,2.333333
+34,80,3,22.333333,15.666667,6.666667

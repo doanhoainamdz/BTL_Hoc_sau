@@ -1,0 +1,4 @@
+﻿model,seed,panel_row,panel_col,true_label,predicted_label,predicted_class_confidence_pct,observation
+A_REG,17,1,3,grasshopper,cockroach,25.0,"Thân côn trùng có màu sẫm, nằm dọc mép lá. Đặc điểm phân biệt ở chân và thân khó thấy."
+A_REG,17,2,1,banana,guacamole,8.6,"Ảnh cận cảnh cho thấy bề mặt có đốm, chỉ giữ lại một phần đường viền đặc trưng của quả."
+A_REG,17,2,3,king penguin,snorkel,39.0,Màu xanh và bối cảnh dưới nước nổi bật. Hình dáng chim thiếu chi tiết rõ ở độ phân giải 64 × 64.

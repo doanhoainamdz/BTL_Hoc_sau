@@ -1,0 +1,16 @@
+﻿name,depth,residual,augmentation,weight_decay,dropout,smoothing
+R18,18,True,False,0.0,0.0,0.0
+A,18,True,True,0.0,0.0,0.0
+REG,18,True,False,0.0005,0.2,0.1
+A_REG,18,True,True,0.0005,0.2,0.1
+P18,18,False,False,0.0,0.0,0.0
+P10,10,False,False,0.0,0.0,0.0
+R10,10,True,False,0.0,0.0,0.0
+P34,34,False,False,0.0,0.0,0.0
+R34,34,True,False,0.0,0.0,0.0
+WD,18,True,False,0.0005,0.0,0.0
+DROP,18,True,False,0.0,0.2,0.0
+LS,18,True,False,0.0,0.0,0.1
+A_WD,18,True,True,0.0005,0.0,0.0
+A_DROP,18,True,True,0.0,0.2,0.0
+A_LS,18,True,True,0.0,0.0,0.1

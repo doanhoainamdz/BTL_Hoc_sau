@@ -1,0 +1,3 @@
+﻿model,seed,top1,images,correct,wrong
+A_REG,17,59.53,10000,5953,4047
+R18,17,43.4,10000,4340,5660

@@ -1,0 +1,41 @@
+﻿true_label,predicted_label,count,pct_of_true_class,model,seed
+plunger,wooden spoon,5,10.0,A_REG,17
+dumbbell,plunger,4,8.0,A_REG,17
+plunger,dumbbell,4,8.0,A_REG,17
+oboe,bow tie,3,6.0,A_REG,17
+bow tie,oboe,2,4.0,A_REG,17
+reel,dumbbell,2,4.0,A_REG,17
+reel,pole,2,4.0,A_REG,17
+standard poodle,swimming trunks,2,4.0,A_REG,17
+swimming trunks,reel,2,4.0,A_REG,17
+swimming trunks,umbrella,2,4.0,A_REG,17
+bannister,pole,1,2.0,A_REG,17
+bannister,reel,1,2.0,A_REG,17
+bannister,syringe,1,2.0,A_REG,17
+bow tie,hog,1,2.0,A_REG,17
+bow tie,swimming trunks,1,2.0,A_REG,17
+bow tie,umbrella,1,2.0,A_REG,17
+dumbbell,bow tie,1,2.0,A_REG,17
+dumbbell,syringe,1,2.0,A_REG,17
+hog,standard poodle,1,2.0,A_REG,17
+hog,wooden spoon,1,2.0,A_REG,17
+oboe,dumbbell,1,2.0,A_REG,17
+oboe,reel,1,2.0,A_REG,17
+plunger,bow tie,1,2.0,A_REG,17
+pole,dumbbell,1,2.0,A_REG,17
+pole,syringe,1,2.0,A_REG,17
+pole,wooden spoon,1,2.0,A_REG,17
+pop bottle,bow tie,1,2.0,A_REG,17
+pop bottle,bucket,1,2.0,A_REG,17
+pop bottle,standard poodle,1,2.0,A_REG,17
+reel,swimming trunks,1,2.0,A_REG,17
+reel,syringe,1,2.0,A_REG,17
+reel,wooden spoon,1,2.0,A_REG,17
+syringe,bow tie,1,2.0,A_REG,17
+syringe,oboe,1,2.0,A_REG,17
+syringe,pole,1,2.0,A_REG,17
+umbrella,plunger,1,2.0,A_REG,17
+wooden spoon,bow tie,1,2.0,A_REG,17
+wooden spoon,plunger,1,2.0,A_REG,17
+wooden spoon,pole,1,2.0,A_REG,17
+wooden spoon,reel,1,2.0,A_REG,17

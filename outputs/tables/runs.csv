@@ -1,0 +1,46 @@
+﻿model,seed,top1,top5,best_epoch,source,person
+A,17,54.97,78.54,39,Lượt 1_Người 2.ipynb,2
+A,29,55.31,78.66,35,Lượt 1_Người 2.ipynb,2
+A,43,55.08,78.77,36,Lượt 1_Người 2.ipynb,2
+A_DROP,17,55.37,79.24,40,phan3.ipynb,5
+A_DROP,29,55.94,79.58,39,phan3.ipynb,5
+A_DROP,43,55.63,79.57,40,phan3.ipynb,5
+A_LS,17,55.19,77.77,37,ch-y-l-n-3.ipynb,1
+A_LS,29,55.62,78.51,36,ch-y-l-n-3.ipynb,1
+A_LS,43,55.51,78.42,40,ch-y-l-n-3.ipynb,1
+A_REG,17,59.53,81.95,40,người 4_bản 1.ipynb,4
+A_REG,29,59.47,82.81,39,người 4_bản 1.ipynb,4
+A_REG,43,58.97,81.8,38,người 4_bản 1.ipynb,4
+A_WD,17,58.13,81.42,39,phan3-3.ipynb,3
+A_WD,29,59.01,81.85,38,phan3-3.ipynb,3
+A_WD,43,59.43,81.58,38,phan3-3.ipynb,3
+DROP,17,41.31,67.24,37,người 4_bản 3.ipynb,4
+DROP,29,41.42,67.21,37,người 4_bản 3.ipynb,4
+DROP,43,40.64,67.62,31,người 4_bản 3.ipynb,4
+LS,17,40.5,64.83,20,phan2.ipynb,5
+LS,29,39.75,64.53,21,phan2.ipynb,5
+LS,43,40.41,63.84,22,phan2.ipynb,5
+P10,17,40.28,66.72,31,người 4_bản 2.ipynb,4
+P10,29,39.5,66.49,32,người 4_bản 2.ipynb,4
+P10,43,39.79,66.69,27,người 4_bản 2.ipynb,4
+P18,17,45.24,71.69,37,phan3-2 (1).ipynb,3
+P18,29,44.66,71.07,25,phan3-2 (1).ipynb,3
+P18,43,45.81,71.39,35,phan3-2 (1).ipynb,3
+P34,17,39.15,64.8,27,chạy lần 2.ipynb,1
+P34,29,38.56,65.59,29,chạy lần 2.ipynb,1
+P34,43,38.97,65.59,37,chạy lần 2.ipynb,1
+R10,17,38.85,65.85,40,phan1.ipynb,5
+R10,29,37.78,64.93,26,phan1.ipynb,5
+R10,43,38.23,65.21,28,phan1.ipynb,5
+R18,17,43.4,69.56,27,chạy lần 1 người 1.ipynb,1
+R18,29,43.43,69.07,22,chạy lần 1 người 1.ipynb,1
+R18,43,43.1,69.46,25,chạy lần 1 người 1.ipynb,1
+R34,17,43.24,69.7,21,Lượt 2 người 2.ipynb,2
+R34,29,44.56,70.37,27,Lượt 2 người 2.ipynb,2
+R34,43,43.72,69.54,22,Lượt 2 người 2.ipynb,2
+REG,17,43.01,68.6,35,phan3-1.ipynb,3
+REG,29,43.75,68.03,35,phan3-1.ipynb,3
+REG,43,43.88,68.64,33,phan3-1.ipynb,3
+WD,17,46.99,72.89,29,Lượt 3_Người 2.ipynb,2
+WD,29,46.01,71.95,30,Lượt 3_Người 2.ipynb,2
+WD,43,46.67,71.78,29,Lượt 3_Người 2.ipynb,2

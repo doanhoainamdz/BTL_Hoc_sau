@@ -1,0 +1,4 @@
+﻿model,seed,true_label,correct,images,recall_pct
+A_REG,17,plunger,9,50,18.0
+A_REG,17,syringe,11,50,22.0
+A_REG,17,wooden spoon,11,50,22.0
